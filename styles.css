@@ -1,0 +1,178 @@
+/*
+  Propósito: Estilos do site "Universo em Foco".
+  - Paleta escura com detalhes em azul/roxo/branco
+  - Ajustes de tipografia, espaçamentos e responsividade
+  - Facilitar a troca de imagens (hero, cards, galeria)
+*/
+
+/* ===========================
+   VARIÁVEIS DE TEMA
+   - Cores facilmente ajustáveis
+=========================== */
+:root {
+  --bg-deep: #0b0f1a;     /* Fundo mais escuro (profundidade) */
+  --bg-dark: #0f1526;     /* Fundo escuro principal */
+  --accent:  #6c8cff;     /* Azul violeta (destaques) */
+  --accent-2:#a18aff;     /* Roxo suave (detalhes) */
+  --text:    #e8ecff;     /* Texto principal claro */
+  --muted:   #9aa6c1;     /* Texto secundário */
+}
+
+/* Resetzinho suave + tipografia base */
+html, body {
+  height: 100%;
+}
+body {
+  font-family: system-ui, -apple-system, "Segoe UI", Roboto, "Helvetica Neue", Arial, "Noto Sans", "Liberation Sans", sans-serif;
+  color: var(--text);
+  background: linear-gradient(180deg, var(--bg-deep), var(--bg-dark));
+  line-height: 1.6;
+}
+
+/* Links */
+a, .nav-link {
+  color: #dfe6ff;
+}
+a:hover, .nav-link:hover {
+  color: #ffffff;
+}
+
+/* ===========================
+   NAVBAR / HEADER
+=========================== */
+.site-header {
+  position: relative;
+  z-index: 10;
+}
+
+/* Texto da marca ao lado da logo */
+.brand-text {
+  font-weight: 700;
+  letter-spacing: .3px;
+}
+
+/* ===========================
+   HERO (SEÇÃO INÍCIO)
+   - Imagem de fundo via CSS para fácil troca
+=========================== */
+.hero {
+  min-height: 72vh;
+  display: grid;
+  place-items: center;
+  text-align: center;
+
+  /* TROQUE a URL abaixo pela sua imagem real depois */
+  background-image: url("https://via.placeholder.com/1600x800.png?text=Fundo+Espacial");
+  background-size: cover;
+  background-position: center;
+  background-repeat: no-repeat;
+
+  /* overlay sutil para ler melhor o texto */
+  position: relative;
+  isolation: isolate;
+}
+.hero::after {
+  content: "";
+  position: absolute;
+  inset: 0;
+  background: radial-gradient(ellipse at 50% 20%, rgba(12,17,34,.6), rgba(12,17,34,.85));
+  z-index: -1;
+}
+
+/* Título e descrição do hero */
+.hero .display-4 {
+  color: #fff;
+  text-shadow: 0 4px 32px rgba(0,0,0,.6);
+}
+.hero .lead {
+  color: var(--muted);
+}
+
+/* Estilo do botão principal */
+.btn-primary {
+  background: linear-gradient(90deg, var(--accent), var(--accent-2));
+  border: none;
+  box-shadow: 0 6px 18px rgba(108,140,255,.35);
+}
+.btn-primary:hover {
+  filter: brightness(1.05);
+}
+
+/* ===========================
+   SEÇÕES (PADRÃO)
+=========================== */
+.section-title {
+  font-weight: 800;
+  letter-spacing: .2px;
+  margin-bottom: .5rem;
+}
+.section-text {
+  color: var(--muted);
+  margin-bottom: 1rem;
+}
+
+/* Fundo escuro suave */
+.section-dark {
+  background: rgba(255,255,255,0.01);
+  backdrop-filter: blur(2px);
+}
+
+/* Fundo mais profundo */
+.section-deep {
+  background: rgba(0,0,0,0.12);
+}
+
+/* ===========================
+   CARDS (EXPLORAÇÃO)
+=========================== */
+.card {
+  background: rgba(16, 22, 41, 0.6);
+  color: var(--text);
+  border: 1px solid rgba(255,255,255,0.06);
+}
+.card .card-title {
+  color: #ffffff;
+}
+.card .card-text {
+  color: var(--muted);
+}
+/* Efeito leve de brilho ao passar o mouse */
+.card-glow {
+  transition: transform .2s ease, box-shadow .2s ease;
+}
+.card-glow:hover {
+  transform: translateY(-4px);
+  box-shadow: 0 14px 40px rgba(108,140,255,.18);
+}
+
+/* ===========================
+   GALERIA
+   - Imagens fluidas, cantos arredondados
+=========================== */
+.gallery-img {
+  display: block;
+  width: 100%;
+  height: auto;
+  object-fit: cover;
+}
+
+/* ===========================
+   FOOTER
+=========================== */
+footer {
+  color: var(--muted);
+}
+.social-link {
+  color: #c9d4ff;
+}
+.social-link:hover {
+  color: #ffffff;
+}
+
+/* ===========================
+   RESPONSIVIDADE
+=========================== */
+@media (max-width: 576px) {
+  .hero { min-height: 68vh; }
+  .brand-text { display: none; } /* opcional: esconde o texto da marca no mobile */
+}

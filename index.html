@@ -1,0 +1,252 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+  <!--
+    Propósito: Documento HTML principal do site "Universo em Foco".
+    - Estrutura semântica (header, main, section, footer)
+    - Integra Bootstrap 5, Bootstrap Icons, CSS próprio e JS próprio
+    - Todas as seções pedidas no briefing
+  -->
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Universo em Foco</title>
+
+  <!-- Bootstrap CSS -->
+  <link href="https://cdnjs.cloudflare.com/ajax/libs/bootstrap/5.3.3/css/bootstrap.min.css" rel="stylesheet" />
+
+  <!-- Bootstrap Icons (ícones do footer) -->
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/bootstrap-icons/1.11.3/font/bootstrap-icons.min.css">
+
+  <!-- CSS do projeto -->
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <!-- ===========================
+       HEADER / NAVBAR
+       - Logo à esquerda (placeholder)
+       - Menu à direita
+       - Logo responsiva até 60px de altura
+  ============================ -->
+  <header class="site-header">
+    <nav class="navbar navbar-expand-lg navbar-dark bg-transparent py-3">
+      <div class="container">
+        <!-- LOGO: troque o src quando tiver sua imagem -->
+        <a class="navbar-brand d-flex align-items-center gap-2" href="#inicio">
+          <img
+            src="img/logo.png"
+            alt="Logo Universo em Foco"
+            class="logo"
+            height="180px"
+            width="250px"
+            loading="lazy"
+          />
+          
+        </a>
+
+        <!-- Botão do menu no mobile -->
+        <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#menuPrincipal" aria-controls="menuPrincipal" aria-expanded="false" aria-label="Alternar navegação">
+          <span class="navbar-toggler-icon"></span>
+        </button>
+
+        <!-- Links de navegação -->
+        <div class="collapse navbar-collapse" id="menuPrincipal">
+          <ul class="navbar-nav ms-auto align-items-lg-center">
+            <li class="nav-item"><a class="nav-link" href="#inicio">Início</a></li>
+            <li class="nav-item"><a class="nav-link" href="#exploracao">Exploração</a></li>
+            <li class="nav-item"><a class="nav-link" href="#galeria">Galeria</a></li>
+            <li class="nav-item"><a class="nav-link" href="#contato">Contato</a></li>
+          </ul>
+        </div>
+      </div>
+    </nav>
+
+    <!-- ===========================
+         SEÇÃO INÍCIO / HERO
+         - Fundo com imagem espacial (placeholder no CSS)
+         - Título + subtítulo + botão
+    ============================ -->
+    <section id="inicio" class="hero d-flex align-items-center">
+      <div class="container">
+        <div class="row justify-content-center text-center">
+          <div class="col-xl-8">
+            <h1 class="display-4 fw-bold mb-3">Explorando o universo</h1>
+            <p class="lead mb-4">Dos primeiros foguetes às galáxias mais distantes — embarque nessa jornada de conhecimento.</p>
+            <a href="#exploracao" class="btn btn-primary btn-lg fw-semibold">Quero embarcar!</a>
+          </div>
+        </div>
+      </div>
+    </section>
+  </header>
+
+  <!-- ===========================
+       CONTEÚDO PRINCIPAL
+  ============================ -->
+  <main>
+    <!-- ===========================
+         SEÇÃO EXPLORAÇÃO
+         - Texto explicativo
+         - Cards com imagens (placeholders)
+    ============================ -->
+    <section id="exploracao" class="py-5 section-dark">
+      <div class="container">
+        <!-- Título e texto -->
+        <div class="row mb-4">
+          <div class="col-lg-10 mx-auto">
+            <h2 class="section-title">O que é Astronomia e Astronáutica?</h2>
+            <p class="section-text">
+              A <strong>astronomia</strong> estuda os corpos celestes, sua origem e evolução, enquanto a
+              <strong>astronáutica</strong> desenvolve tecnologias para alcançar e operar no espaço — foguetes,
+              satélites e sondas que tornam possível explorar o cosmos. Juntas, ampliam nosso entendimento sobre o
+              universo e inspiram novas gerações a irem além.
+            </p>
+          </div>
+        </div>
+
+        <!-- Cards ilustrativos -->
+        <div class="row g-4">
+          <!-- Card 1: Foguete -->
+          <div class="col-sm-6 col-lg-4">
+            <div class="card h-100 shadow-sm card-glow">
+              <img src="img/falcon9.png" class="card-img-top" alt="Foguete Falcon 9" loading="lazy">
+              <div class="card-body">
+                <h5 class="card-title">Propulsão & Foguetes</h5>
+                <p class="card-text">Motores e estágios que vencem a gravidade da Terra para colocar satélites e sondas em órbita.</p>
+              </div>
+            </div>
+          </div>
+
+          <!-- Card 2: Planeta -->
+          <div class="col-sm-6 col-lg-4">
+            <div class="card h-100 shadow-sm card-glow">
+              <img src="img/terra.png" class="card-img-top" alt="" loading="lazy">
+              <div class="card-body">
+                <h5 class="card-title">Mundos Distantes</h5>
+                <p class="card-text">Planetas rochosos e gasosos, luas e asteroides compõem a diversidade do nosso Sistema Solar.</p>
+              </div>
+            </div>
+          </div>
+
+          <!-- Card 3: Telescópio -->
+          <div class="col-sm-6 col-lg-4">
+            <div class="card h-100 shadow-sm card-glow">
+              <img src="img/telescopio.png" class="card-img-top" alt="Imagem de telescópio" loading="lazy">
+              <div class="card-body">
+                <h5 class="card-title">🔭 O Maior Telescópio do Mundo</h5>
+                <p class="card-text">O Gran Telescopio Canarias, com 10,4 m de diâmetro, é o maior telescópio do mundo. Localizado nas Ilhas Canárias, ele observa galáxias distantes e ajuda cientistas a explorar os segredos do universo.</p>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>      
+    </section>
+
+    <!-- ===========================
+         SEÇÃO GALERIA
+         - Grid com 4+ imagens (placeholders)
+         - Imagens responsivas e arredondadas
+    ============================ -->
+    <section id="galeria" class="py-5 section-deep">
+      <div class="container">
+        <div class="row mb-4">
+          <div class="col-lg-10 mx-auto text-center">
+            <h2 class="section-title">Galeria</h2>
+            <p class="section-text">Alguns registros que inspiram nossa curiosidade sem fim.</p>
+          </div>
+        </div>
+
+        <!-- Grade de imagens -->
+        <div class="row g-4">
+          <!-- Dica: troque os src pelo caminho das suas imagens -->
+          <div class="col-6 col-md-4 col-lg-3">
+            <img src="img/nebulosaOrion.png" alt="Nebulosa orion" class="img-fluid rounded-4 shadow-sm gallery-img" loading="lazy">
+          </div>
+          <div class="col-6 col-md-4 col-lg-3">
+            <img src="img/vialactea.png" alt="Via Láctea " class="img-fluid rounded-4 shadow-sm gallery-img" loading="lazy">
+          </div>
+          <div class="col-6 col-md-4 col-lg-3">
+            <img src="img/marte.png" alt="Marte" class="img-fluid rounded-4 shadow-sm gallery-img" loading="lazy">
+          </div>
+          <div class="col-6 col-md-4 col-lg-3">
+            <img src="img/saturno.png" alt="Saturno" class="img-fluid rounded-4 shadow-sm gallery-img" loading="lazy">
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ===========================
+         SEÇÃO CONTATO
+         - Formulário com nome, e-mail e mensagem
+         - Layout centralizado
+    ============================ -->
+    <section id="contato" class="py-5 section-dark">
+      <div class="container">
+        <div class="row justify-content-center">
+          <div class="col-lg-8 col-xl-7">
+            <div class="card shadow-sm border-0 rounded-4">
+              <div class="card-body p-4 p-md-5">
+                <h2 class="section-title mb-3">Fale com a equipe</h2>
+                <p class="section-text mb-4">Nosso canal está aberto para pesquisadores, estudantes e entusiastas que desejam compartilhar estudos, projetos ou ideias relacionados ao espaço e à ciência. Juntos, podemos ampliar o conhecimento e inspirar novas descobertas.</p>
+
+                <!--
+                  Observação: o formulário abaixo é demonstrativo.
+                  O script.js exibe uma mensagem no envio.
+                -->
+                <form id="contatoForm" novalidate>
+                  <div class="mb-3">
+                    <label for="nome" class="form-label">Nome</label>
+                    <input type="text" class="form-control" id="nome" name="nome" placeholder="Seu nome completo" required>
+                  </div>
+
+                  <div class="mb-3">
+                    <label for="email" class="form-label">E-mail</label>
+                    <input type="email" class="form-control" id="email" name="email" placeholder="seu@email.com" required>
+                  </div>
+
+                  <div class="mb-4">
+                    <label for="mensagem" class="form-label">Mensagem</label>
+                    <textarea class="form-control" id="mensagem" name="mensagem" rows="4" placeholder="Escreva sua mensagem" required></textarea>
+                  </div>
+
+                  <div class="d-grid">
+                    <button type="submit" class="btn btn-primary btn-lg rounded-pill">Enviar mensagem</button>
+                  </div>
+                </form>
+
+                <!-- Área para retorno de mensagens do script -->
+                <div id="formFeedback" class="mt-3" role="alert" aria-live="polite"></div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>      
+    </section>
+  </main>
+
+  <!-- ===========================
+       RODAPÉ
+       - Ícones sociais (links fictícios)
+       - Frase final
+  ============================ -->
+  <footer class="py-4 text-center section-deep border-top border-opacity-10">
+    <p class="mb-2">Acesse nossas redes:</p>
+    <div class="d-flex gap-3 justify-content-center fs-4 mb-3">
+      <a class="text-decoration-none social-link" href="#" aria-label="WhatsApp">
+        <i class="bi bi-whatsapp"></i>
+      </a>
+      <a class="text-decoration-none social-link" href="#" aria-label="Instagram">
+        <i class="bi bi-instagram"></i>
+      </a>
+      <a class="text-decoration-none social-link" href="#" aria-label="TikTok">
+        <i class="bi bi-tiktok"></i>
+      </a>
+    </div>
+    <p class="mb-0 small opacity-75">Desenvolvido por Marina Leme. Inspirando futuras gerações a olhar para as estrelas.</p>
+  </footer>
+
+  <!-- Bootstrap JS (bundle com Popper) -->
+  <script src="https://cdnjs.cloudflare.com/ajax/libs/bootstrap/5.3.3/js/bootstrap.bundle.min.js"></script>
+
+  <!-- JS do projeto -->
+  <script src="script.js"></script>
+</body>
+</html>
